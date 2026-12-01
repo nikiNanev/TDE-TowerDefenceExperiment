@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tester/Dev/Experimenting/gamedev/tile_mappers/external/glad/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
